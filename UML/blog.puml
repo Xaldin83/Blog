@@ -1,0 +1,33 @@
+@startuml Blog
+class Utilisateur{
+    -id : interger
+    +pseudo : varchar
+    -mail : varchar
+    #"mot de passe": varchar
+
+    connection():void
+    modifier():void
+    supprimer():void
+    creerUnBlog():blog
+}
+
+class article{
+-id : interger
++texte : varchar
++titre : varchar
+
+modifier()
+sauvegarder()
+supprimer()
+}
+
+class lien{
+    -id_utilisateur
+    -id_blog
+    +titre_blog
+    +nom_utilisateur
+}
+
+Utilisateur "Ecrit"--> article
+Utilisateur "Donne son id"--> lien
+article "Donne son id"-->lien

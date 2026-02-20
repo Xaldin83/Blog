@@ -1,0 +1,20 @@
+header{
+    display: flex;
+    border-bottom: 1px rgba(0, 0, 0, 0.367) solid;
+    padding-bottom: 10px;
+}
+
+header>a{
+    padding: 10px;
+    background-color: aquamarine;
+    border-radius: 20px;
+    color: azure;
+    font-size: 20px;
+    text-decoration: none;
+    transition: all 0.3s ease-in-out;
+    &:hover{
+        background-color: rgba(127, 255, 212, 0.427);
+        transition: all 0.3s ease-in-out;
+        color: rgb(121, 128, 128);
+    }
+}

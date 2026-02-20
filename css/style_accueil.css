@@ -1,0 +1,264 @@
+/* 1. Reset et base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7f6;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* 2. Header */
+header{
+    background-color: #2c3e50;
+    color: white;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between; /* Aligne le titre à gauche et le bouton à droite */
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+footer{
+    background-color: #2c3e50;
+    color: white;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: center; /* Aligne le titre à gauche et le bouton à droite */
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* 3. Main content */
+main {
+    flex: 1; /* Prend tout l'espace restant */
+    padding: 3rem 5%;
+    max-width:max-content;
+    margin: auto;
+    flex-direction: column;
+    align-items: center; /* Centre le contenu horizontalement */
+    gap: 20px;
+}
+
+h1 ,p,h2{
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    color: #2c3e50;
+    text-align: center;
+}
+
+/* 4. Style des Boutons */
+a {
+    padding: 10px 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Pour l'image de la photo de profil */
+img{
+    max-width: 500px;
+}
+
+/* Bouton spécifique au Header */
+header a {
+    background-color: #e74c3c;
+    color: white;
+}
+
+header a:hover {
+    background-color: #c0392b;
+}
+
+/* Boutons dans le Main */
+main a {
+    background-color: #3498db;
+    color: white;
+    width: 200px; /* Largeur fixe pour l'uniformité */
+}
+
+main a:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px); /* Petit effet de levée */
+}
+
+/* Optionnel : Différencier les deux boutons du main */
+main a:last-of-type {
+    background-color: #2ecc71;
+}
+
+main a:last-of-type:hover {
+    background-color: #27ae60;
+}
+
+main>article{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+}
+
+main>div {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 20px;
+    justify-items: center;
+}
+
+
+/* 5. Formulaire */
+form {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px; /* Évite que le formulaire soit trop large */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: auto;
+    margin-top: 20px;
+}
+
+label {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: -10px; /* Rapproche le label de son input */
+}
+
+input[type="text"],
+input[type="password"] {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #3498db; /* Rappel de la couleur bleue */
+}
+
+/* Style spécifique pour l'input submit */
+input[type="submit"] {
+    background-color: #2c3e50;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+input[type="submit"]:hover {
+    background-color: #1a252f;
+}
+
+textarea{
+    resize: none;
+    padding: 10px;
+}
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse; /* Supprime l'espace entre les bordures */
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: #2c3e50;
+    color: white;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+/* Effet zébré : une ligne sur deux est grisée */
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Survol de la ligne */
+tbody tr:hover {
+    background-color: #f1f4f6;
+}
+
+
+/* Style des liens d'action (Modifier/Supprimer) */
+.actions a {
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+    color: white;
+}
+
+
+.delete-link {
+    color: #e74c3c;
+}
+
+.edit-link:hover {
+    color: #2980b9;
+    text-decoration: underline;
+}
+
+.delete-link:hover {
+    color: #c0392b;
+    text-decoration: underline;
+}
+
+/* Les id */
+
+#div_accueil{
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+}
+
+#table-container {
+    display: flex;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 30px;
+    overflow-x: auto; /* Permet le scroll sur mobile si le tableau est large */
+}
+
+
+.actions a {
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
